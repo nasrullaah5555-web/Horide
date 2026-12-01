@@ -103,7 +103,7 @@ jobs:
       SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
       API_URL: ${{ inputs.api_url || 'https://musride-staging-api.onrender.com' }}
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           path: apks
           merge-multiple: true
